@@ -4,6 +4,7 @@
 #include <QDebug>
 #include <QDir>
 #include <QGuiApplication>
+#include <QIcon>
 #include <QQmlApplicationEngine>
 #include <QSettings>
 #include <QStandardPaths>
@@ -19,6 +20,7 @@ int main(int argc, char *argv[])
     QCoreApplication::setApplicationName(QStringLiteral("Montaż Filmów"));
 
     QCoreApplication::setApplicationVersion(QStringLiteral(MONTAZ_RELEASE_VERSION));
+    QGuiApplication::setWindowIcon(QIcon(QStringLiteral(":/assets/MontazFilmow.ico")));
 
     QQmlApplicationEngine engine;
     engine.setInitialProperties({{QStringLiteral("confirmUnsavedOnClose"), true},

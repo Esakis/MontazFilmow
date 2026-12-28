@@ -350,10 +350,16 @@ qt_add_qml_module(MontazUi
 )
 
 qt_add_executable(MontazFilmow WIN32 src/app/main.cpp)
+qt_add_resources(MontazFilmow app_icon
+    PREFIX "/"
+    FILES assets/MontazFilmow.ico
+)
 target_compile_definitions(MontazFilmow PRIVATE MONTAZ_RELEASE_VERSION="${MONTAZ_RELEASE_VERSION}")
 if(WIN32)
     enable_language(RC)
     configure_file(src/app/version.rc.in version.rc @ONLY)
+    set_source_files_properties("${CMAKE_CURRENT_BINARY_DIR}/version.rc" PROPERTIES
+        OBJECT_DEPENDS "${CMAKE_CURRENT_SOURCE_DIR}/assets/MontazFilmow.ico")
     target_sources(MontazFilmow PRIVATE "${CMAKE_CURRENT_BINARY_DIR}/version.rc")
 endif()
 target_link_libraries(MontazFilmow PRIVATE MontazUi MontazCore MontazRender)

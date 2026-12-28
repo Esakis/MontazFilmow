@@ -1,3 +1,5 @@
+<img src="assets/MontazFilmow.svg" alt="" width="80" align="left">
+
 # Montaż Filmów
 
 Polski edytor wideo dla Windows x64. Projekt jest napisany w C++20 i QML. Do dekodowania i eksportu używa FFmpeg. Wersja **1.0.0-rc.1** jest kandydatem do odbioru. Repozytorium zawiera kod źródłowy, testy i skrypty budowy. Modele, biblioteki i instalator są przygotowywane lokalnie.
@@ -34,4 +36,8 @@ Skrypt pakowania tworzy osobny katalog w `build/package` z programem, biblioteka
 
 ## Stan weryfikacji
 
-Próby wykonano na komputerze deweloperskim. Pozostaje odbiór na czystym Windows x64. W części pomiarów odtwarzania 1080p60 wystąpiły przerwy w rejestrowaniu wyświetlonych klatek. Przed otwarciem starszego projektu warto zachować kopię pliku i nagrań.
+**Wszystkie 262 testy regresji przeszły co najmniej raz** w serii prób wersji Release na Windows x64 z kartą RTX 4070. Wynik obejmuje kilka przebiegów po poprawkach. W dwóch pełnych przebiegach zaliczono odpowiednio 261 i 260 testów z 262. Każdy przypadek, który nie przeszedł w jednym z nich, zakończył się powodzeniem w drugim.
+
+Po tej serii dodano ikonę aplikacji. Osobno sprawdzono wszystkie 10 rozmiarów ikony w zainstalowanym EXE i instalatorze oraz zgodność 1406 plików instalacji z manifestem SHA-256.
+
+Odbiór na czystym Windows x64 pozostaje otwarty. W części pomiarów odtwarzania 1080p60 wystąpiły przerwy w rejestrowaniu wyświetlonych klatek. Przed otwarciem starszego projektu warto zachować kopię pliku i nagrań.

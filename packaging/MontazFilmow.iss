@@ -5,6 +5,7 @@
 #define ProductVersion "1.0.0-rc.1"
 
 [Setup]
+SetupIconFile=..\assets\MontazFilmow.ico
 AppId={{936E8D75-39EC-4482-BC90-8F932820B38F}
 AppName={#ProductName}
 AppVersion={#ProductVersion}
