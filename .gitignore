@@ -1,0 +1,15 @@
+build/
+.vs/
+local.paths.psd1
+deps/
+
+/packaging/local/
+__pycache__/
+*.pyc
+*.user
+*.pdb
+*.exe
+*.dll
+*.env
+*.pem
+*.key
